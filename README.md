@@ -12,6 +12,17 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/MarkMartinns/projector-booster/releases/download/v3.0/projector-boost-v3.0.apk">
+    <img src="https://img.shields.io/badge/⬇%20Baixar%20APK-Volume%20Boost%2B%20v3.0%20(41%20KB)-FF0033?style=for-the-badge&logo=android&logoColor=white" alt="Baixar APK Volume Boost+ v3.0" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/MarkMartinns/projector-booster/releases/latest">
+    <img src="https://img.shields.io/badge/GitHub%20Releases-v3.0%20Latest-00E676?style=for-the-badge&logo=github&logoColor=0F0F0F" alt="Ver Release v3.0" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="#-download-apk">📥 Download</a> &nbsp;•&nbsp;
   <a href="#-destaques">✨ Destaques</a> &nbsp;•&nbsp;
   <a href="#-interface-touch--android-tv">📱 Interface</a> &nbsp;•&nbsp;
   <a href="#-perfis-de-equalização">🎛️ Perfis EQ</a> &nbsp;•&nbsp;
@@ -132,6 +143,23 @@ projector-booster/
 4. **Compatibilidade Android 13 / 14 (`targetSdk 34`):** usa `ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK` no `startForeground()` e `Context.RECEIVER_EXPORTED` no registro dinâmico do receiver.
 
 </details>
+
+---
+
+## 📥 Download (APK)
+
+<p align="center">
+  <a href="https://github.com/MarkMartinns/projector-booster/releases/download/v3.0/projector-boost-v3.0.apk">
+    <img src="https://img.shields.io/badge/Download%20Direto-projector--boost--v3.0.apk-FF0033?style=for-the-badge&logo=android&logoColor=white" alt="Download Direto projector-boost-v3.0.apk" />
+  </a>
+</p>
+
+| Arquivo | Versão | Requisitos | Tamanho | SHA-256 |
+| :--- | :---: | :---: | :---: | :--- |
+| [**`projector-boost-v3.0.apk`**](https://github.com/MarkMartinns/projector-booster/releases/download/v3.0/projector-boost-v3.0.apk) | `v3.0` (`code 3`) | Android `8.0+` (API 26+) / Android TV | `41,7 KB` | `4a68aeaabf7203bbe53f59831f5b560f0ffc63c9c2378bf37f42712d5e49c78d` |
+
+> [!TIP]
+> **Como instalar:** baixe o APK pelo botão acima no seu celular, tablet, projetor ou Android TV, abra o arquivo e permita *"Instalar apps desconhecidos"* se solicitado — ou instale via ADB com `adb install -r projector-boost-v3.0.apk`.
 
 ---
 
