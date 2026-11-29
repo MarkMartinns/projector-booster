@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Red glowing circular badge -->
+    <path
+        android:fillColor="#FF0033"
+        android:pathData="M54,22 A32,32 0 1,1 53.99,22 Z" />
+    <!-- Speaker body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,47 L44,47 L54,37 L54,71 L44,61 L36,61 Z" />
+    <!-- Inner sound wave -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M60,46.5 C63.5,49.5 63.5,58.5 60,61.5" />
+    <!-- Outer sound wave -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M66.5,41 C72.5,47 72.5,61 66.5,67" />
+    <!-- Plus mark (top-right) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M69,30 H73 V34 H77 V38 H73 V42 H69 V38 H65 V34 H69 Z" />
+</vector>

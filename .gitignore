@@ -1,0 +1,21 @@
+# Build outputs & binaries
+build/
+*.apk
+*.aab
+*.idsig
+*.dex
+*.class
+
+# Keystores & signing secrets
+*.jks
+*.keystore
+*.p12
+
+# Logs & local IDE files
+*.log
+.gradle/
+.idea/
+*.iml
+local.properties
+.DS_Store
+Thumbs.db
