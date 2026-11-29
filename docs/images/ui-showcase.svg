@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="Interface Volume Boost+ v3.0 — Smartphone e Android TV / Projetor">
+  <defs>
+    <linearGradient id="stageBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0B0F"/>
+      <stop offset="100%" stop-color="#15151D"/>
+    </linearGradient>
+    <radialGradient id="stageRed" cx="25%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#FF0033" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FF0033" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="stageCyan" cx="76%" cy="52%" r="42%">
+      <stop offset="0%" stop-color="#4FC3F7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#4FC3F7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="curveFillMock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF0033" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#FF0033" stop-opacity="0.0"/>
+    </linearGradient>
+    <filter id="dropCard" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+    <filter id="redNeon" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Stage Container -->
+  <rect x="2" y="2" width="1116" height="616" rx="24" fill="url(#stageBg)" stroke="#2A2A34" stroke-width="2"/>
+  <rect x="2" y="2" width="1116" height="616" rx="24" fill="url(#stageRed)"/>
+  <rect x="2" y="2" width="1116" height="616" rx="24" fill="url(#stageCyan)"/>
+
+  <!-- ══════════════════ LEFT: SMARTPHONE MOCKUP (EXACT v3.0 UI) ══════════════════ -->
+  <g transform="translate(42, 26)" filter="url(#dropCard)">
+    <!-- Phone Chassis -->
+    <rect x="0" y="0" width="332" height="568" rx="34" fill="#1C1C22" stroke="#3A3A46" stroke-width="2.5"/>
+    <rect x="10" y="10" width="312" height="548" rx="26" fill="#0F0F0F"/>
+    <!-- Status Bar / Camera Dot -->
+    <circle cx="166" cy="24" r="4.5" fill="#23232A"/>
+
+    <!-- App Header -->
+    <g transform="translate(26, 42)">
+      <circle cx="17" cy="17" r="16" fill="#FF0033"/>
+      <path d="M10,14 L13.5,14 L18,9.5 L18,24.5 L13.5,20 L10,20 Z" fill="#FFFFFF"/>
+      <path d="M20.5,13.5 C22.5,15 22.5,19 20.5,20.5" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+      <text x="42" y="15" fill="#F5F5F7" font-family="Segoe UI, sans-serif" font-size="16" font-weight="800">Volume Boost+</text>
+      <text x="42" y="30" fill="#9A9AA2" font-family="Segoe UI, sans-serif" font-size="9.5">Amplificador e equalizador global</text>
+    </g>
+
+    <!-- Card 1: Amplificação Ativa -->
+    <g transform="translate(24, 88)">
+      <rect x="0" y="0" width="284" height="154" rx="16" fill="#1B1B1E" stroke="#2A2A2E" stroke-width="1.2"/>
+      <text x="16" y="26" fill="#F5F5F7" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="700">Amplificação ativa</text>
+      <!-- Switch ON -->
+      <rect x="232" y="12" width="36" height="20" rx="10" fill="#FF0033"/>
+      <circle cx="258" cy="22" r="7.5" fill="#F5F5F7"/>
+
+      <!-- Readout -->
+      <text x="16" y="70" fill="#F5F5F7" font-family="Segoe UI, sans-serif" font-size="29" font-weight="800">+180%</text>
+      <text x="128" y="68" fill="#9A9AA2" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="600">+18.0 dB</text>
+      <rect x="216" y="51" width="52" height="20" rx="10" fill="#3D2E14"/>
+      <text x="242" y="64.5" text-anchor="middle" fill="#FFB300" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="800">ALTO</text>
+
+      <!-- Boost Slider -->
+      <rect x="16" y="88" width="252" height="5" rx="2.5" fill="#38383E"/>
+      <rect x="16" y="88" width="152" height="5" rx="2.5" fill="#FF0033"/>
+      <circle cx="168" cy="90.5" r="7.5" fill="#F5F5F7"/>
+
+      <!-- 4 Quick Boost Chips -->
+      <g transform="translate(16, 112)" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700">
+        <rect x="0" y="0" width="58" height="26" rx="9" fill="#27272B" stroke="#34343B"/><text x="29" y="16.5" text-anchor="middle" fill="#F5F5F7">0%</text>
+        <rect x="64" y="0" width="58" height="26" rx="9" fill="#27272B" stroke="#34343B"/><text x="93" y="16.5" text-anchor="middle" fill="#F5F5F7">+100%</text>
+        <rect x="128" y="0" width="58" height="26" rx="9" fill="#27272B" stroke="#34343B"/><text x="157" y="16.5" text-anchor="middle" fill="#F5F5F7">+200%</text>
+        <rect x="192" y="0" width="58" height="26" rx="9" fill="#27272B" stroke="#34343B"/><text x="221" y="16.5" text-anchor="middle" fill="#F5F5F7">+300%</text>
+      </g>
+    </g>
+
+    <!-- Card 2: Equalizador Global -->
+    <g transform="translate(24, 254)">
+      <rect x="0" y="0" width="284" height="290" rx="16" fill="#1B1B1E" stroke="#2A2A2E" stroke-width="1.2"/>
+      <text x="16" y="23" fill="#F5F5F7" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="700">Equalizador global</text>
+      <text x="16" y="36" fill="#9A9AA2" font-family="Segoe UI, sans-serif" font-size="9">Sobrescreve o áudio de todo o dispositivo</text>
+      <!-- Green Badge + Switch ON -->
+      <rect x="172" y="13" width="52" height="18" rx="9" fill="#1B3A2A"/>
+      <text x="198" y="25" text-anchor="middle" fill="#00E676" font-family="Segoe UI, sans-serif" font-size="8.5" font-weight="800">CINEMA</text>
+      <rect x="232" y="12" width="36" height="20" rx="10" fill="#FF0033"/>
+      <circle cx="258" cy="22" r="7.5" fill="#F5F5F7"/>
+
+      <!-- Live Curve Panel -->
+      <g transform="translate(16, 46)">
+        <rect x="0" y="0" width="252" height="76" rx="10" fill="#121215" stroke="#26262C"/>
+        <line x1="22" y1="38" x2="240" y2="38" stroke="#383842" stroke-dasharray="4 3" stroke-width="1"/>
+        <path d="M 32 27 C 58 27, 58 33, 84 33 C 110 33, 110 31, 136 31 C 162 31, 162 28, 188 28 C 214 28, 214 26, 236 26 L 236 38 L 32 38 Z" fill="url(#curveFillMock)"/>
+        <path d="M 32 27 C 58 27, 58 33, 84 33 C 110 33, 110 31, 136 31 C 162 31, 162 28, 188 28 C 214 28, 214 26, 236 26" fill="none" stroke="#FF0033" stroke-width="2.4" filter="url(#redNeon)"/>
+        <circle cx="32" cy="27" r="3.5" fill="#FF0033"/><circle cx="32" cy="27" r="1.4" fill="#FFF"/>
+        <circle cx="84" cy="33" r="3.5" fill="#FF0033"/><circle cx="84" cy="33" r="1.4" fill="#FFF"/>
+        <circle cx="136" cy="31" r="3.5" fill="#FF0033"/><circle cx="136" cy="31" r="1.4" fill="#FFF"/>
+        <circle cx="188" cy="28" r="3.5" fill="#FF0033"/><circle cx="188" cy="28" r="1.4" fill="#FFF"/>
+        <circle cx="236" cy="26" r="3.5" fill="#FF0033"/><circle cx="236" cy="26" r="1.4" fill="#FFF"/>
+        <g fill="#8A8A96" font-family="Segoe UI, sans-serif" font-size="8" font-weight="700" text-anchor="middle">
+          <text x="32" y="69">60Hz</text><text x="84" y="69">230Hz</text><text x="136" y="69">910Hz</text><text x="188" y="69">3.6k</text><text x="236" y="69">14k</text>
+        </g>
+      </g>
+
+      <!-- Preset Chips Row -->
+      <g transform="translate(16, 132)" font-family="Segoe UI, sans-serif" font-size="9" font-weight="700">
+        <rect x="0" y="0" width="58" height="22" rx="8" fill="#27272B" stroke="#34343B"/><text x="29" y="14" text-anchor="middle" fill="#F5F5F7">Plano</text>
+        <rect x="64" y="0" width="58" height="22" rx="8" fill="#3D121D" stroke="#FF0033" stroke-width="1.3"/><text x="93" y="14" text-anchor="middle" fill="#FFFFFF">Cinema</text>
+        <rect x="128" y="0" width="58" height="22" rx="8" fill="#27272B" stroke="#34343B"/><text x="157" y="14" text-anchor="middle" fill="#F5F5F7">Graves+</text>
+        <rect x="192" y="0" width="58" height="22" rx="8" fill="#27272B" stroke="#34343B"/><text x="221" y="14" text-anchor="middle" fill="#F5F5F7">Voz</text>
+      </g>
+
+      <!-- 5 Horizontal Band Sliders -->
+      <g transform="translate(16, 166)" font-family="Consolas, monospace" font-size="9.5" font-weight="700">
+        <!-- 60 Hz -->
+        <text x="0" y="9" fill="#F5F5F7" font-family="Segoe UI, sans-serif">60 Hz</text>
+        <rect x="48" y="4" width="144" height="4" rx="2" fill="#38383E"/><rect x="48" y="4" width="98" height="4" rx="2" fill="#FF0033"/><circle cx="146" cy="6" r="5" fill="#F5F5F7"/>
+        <text x="252" y="9" text-anchor="end" fill="#FF4D6D">+5.5 dB</text>
+        <!-- 230 Hz -->
+        <text x="0" y="29" fill="#F5F5F7" font-family="Segoe UI, sans-serif">230 Hz</text>
+        <rect x="48" y="24" width="144" height="4" rx="2" fill="#38383E"/><rect x="48" y="24" width="84" height="4" rx="2" fill="#FF0033"/><circle cx="132" cy="26" r="5" fill="#F5F5F7"/>
+        <text x="252" y="29" text-anchor="end" fill="#FF4D6D">+2.5 dB</text>
+        <!-- 910 Hz -->
+        <text x="0" y="49" fill="#F5F5F7" font-family="Segoe UI, sans-serif">910 Hz</text>
+        <rect x="48" y="44" width="144" height="4" rx="2" fill="#38383E"/><rect x="48" y="44" width="87" height="4" rx="2" fill="#FF0033"/><circle cx="135" cy="46" r="5" fill="#F5F5F7"/>
+        <text x="252" y="49" text-anchor="end" fill="#FF4D6D">+3.0 dB</text>
+        <!-- 3.6 kHz -->
+        <text x="0" y="69" fill="#F5F5F7" font-family="Segoe UI, sans-serif">3.6 kHz</text>
+        <rect x="48" y="64" width="144" height="4" rx="2" fill="#38383E"/><rect x="48" y="64" width="94" height="4" rx="2" fill="#FF0033"/><circle cx="142" cy="66" r="5" fill="#F5F5F7"/>
+        <text x="252" y="69" text-anchor="end" fill="#FF4D6D">+4.5 dB</text>
+        <!-- 14 kHz -->
+        <text x="0" y="89" fill="#F5F5F7" font-family="Segoe UI, sans-serif">14 kHz</text>
+        <rect x="48" y="84" width="144" height="4" rx="2" fill="#38383E"/><rect x="48" y="84" width="98" height="4" rx="2" fill="#FF0033"/><circle cx="146" cy="86" r="5" fill="#F5F5F7"/>
+        <text x="252" y="89" text-anchor="end" fill="#FF4D6D">+5.5 dB</text>
+      </g>
+
+      <!-- Bass & Surround Footer Pills -->
+      <line x1="16" y1="266" x2="268" y2="266" stroke="#26262C"/>
+      <text x="16" y="281" fill="#FF4D6D" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="700">Bass Boost: 45%</text>
+      <text x="268" y="281" text-anchor="end" fill="#4FC3F7" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="700">Surround: 35%</text>
+    </g>
+  </g>
+
+  <!-- ══════════════════ RIGHT: ANDROID TV / PROJETOR + DESTAQUES ══════════════════ -->
+  <g transform="translate(414, 34)">
+    <!-- TV / Projector Bezel -->
+    <g filter="url(#dropCard)">
+      <rect x="0" y="0" width="664" height="378" rx="22" fill="#1C1C23" stroke="#3A3A48" stroke-width="2.5"/>
+      <rect x="12" y="12" width="640" height="354" rx="14" fill="#0F0F0F"/>
+      <!-- TV Stand -->
+      <path d="M 278 378 L 386 378 L 404 398 L 260 398 Z" fill="#23232D"/>
+      <rect x="232" y="396" width="200" height="7" rx="3.5" fill="#343442"/>
+    </g>
+
+    <!-- Inside TV Screen: Centered 640dp Responsive Layout with D-pad Focus Ring -->
+    <g transform="translate(72, 28)">
+      <!-- TV Header -->
+      <circle cx="15" cy="15" r="14" fill="#FF0033"/>
+      <path d="M8.5,12.5 L11.5,12.5 L15.5,8.5 L15.5,21.5 L11.5,17.5 L8.5,17.5 Z" fill="#FFFFFF"/>
+      <path d="M18,12 C20,13.5 20,16.5 18,18" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M21,6.5 H22.8 V8.3 H24.6 V10.1 H22.8 V11.9 H21 V10.1 H19.2 V8.3 H21 Z" fill="#FFFFFF"/>
+      <text x="38" y="14" fill="#F5F5F7" font-family="Segoe UI, sans-serif" font-size="15" font-weight="800">Volume Boost+  <tspan fill="#9A9AA2" font-size="11" font-weight="500">• Modo Projetor / Android TV</tspan></text>
+      <rect x="412" y="2" width="108" height="22" rx="11" fill="#102330" stroke="#4FC3F7"/>
+      <text x="466" y="16.5" text-anchor="middle" fill="#81D4FA" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700">CONTROLE D-PAD</text>
+
+      <!-- TV Equalizer Card -->
+      <rect x="0" y="38" width="520" height="282" rx="16" fill="#1B1B1E" stroke="#2A2A2E" stroke-width="1.3"/>
+      <text x="20" y="64" fill="#F5F5F7" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">Equalizador global</text>
+      <rect x="372" y="48" width="84" height="20" rx="10" fill="#1B3A2A"/>
+      <text x="414" y="61.5" text-anchor="middle" fill="#00E676" font-family="Segoe UI, sans-serif" font-size="10" font-weight="800">GRAVES+</text>
+      <rect x="466" y="48" width="36" height="20" rx="10" fill="#FF0033"/>
+      <circle cx="492" cy="58" r="7.5" fill="#F5F5F7"/>
+
+      <!-- TV Live Curve (Graves+) -->
+      <rect x="20" y="78" width="480" height="82" rx="12" fill="#121215" stroke="#26262C"/>
+      <line x1="36" y1="126" x2="484" y2="126" stroke="#383842" stroke-dasharray="5 4"/>
+      <path d="M 52 94 C 106 94, 106 106, 160 106 C 214 106, 214 123, 268 123 C 322 123, 322 121, 376 121 C 430 121, 430 118, 472 118 L 472 126 L 52 126 Z" fill="url(#curveFillMock)"/>
+      <path d="M 52 94 C 106 94, 106 106, 160 106 C 214 106, 214 123, 268 123 C 322 123, 322 121, 376 121 C 430 121, 430 118, 472 118" fill="none" stroke="#FF0033" stroke-width="3" filter="url(#redNeon)"/>
+      <circle cx="52" cy="94" r="4.5" fill="#FF0033"/><circle cx="52" cy="94" r="2" fill="#FFF"/>
+      <circle cx="160" cy="106" r="4.5" fill="#FF0033"/><circle cx="160" cy="106" r="2" fill="#FFF"/>
+      <circle cx="268" cy="123" r="4.5" fill="#FF0033"/><circle cx="268" cy="123" r="2" fill="#FFF"/>
+      <circle cx="376" cy="121" r="4.5" fill="#FF0033"/><circle cx="376" cy="121" r="2" fill="#FFF"/>
+      <circle cx="472" cy="118" r="4.5" fill="#FF0033"/><circle cx="472" cy="118" r="2" fill="#FFF"/>
+      <g fill="#8A8A96" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">
+        <text x="52" y="152">60Hz</text><text x="160" y="152">230Hz</text><text x="268" y="152">910Hz</text><text x="376" y="152">3.6k</text><text x="472" y="152">14k</text>
+      </g>
+
+      <!-- TV 8 Preset Grid with White Focus Ring on Graves+ -->
+      <g transform="translate(20, 172)" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">
+        <!-- Row 1 -->
+        <rect x="0" y="0" width="114" height="28" rx="9" fill="#27272B" stroke="#34343B"/><text x="57" y="18" text-anchor="middle" fill="#F5F5F7">Plano</text>
+        <rect x="122" y="0" width="114" height="28" rx="9" fill="#27272B" stroke="#34343B"/><text x="179" y="18" text-anchor="middle" fill="#F5F5F7">Cinema</text>
+        <!-- Focused + Selected Chip -->
+        <rect x="244" y="0" width="114" height="28" rx="9" fill="#541727" stroke="#FFFFFF" stroke-width="2.2"/><text x="301" y="18" text-anchor="middle" fill="#FFFFFF">Graves+</text>
+        <rect x="366" y="0" width="114" height="28" rx="9" fill="#27272B" stroke="#34343B"/><text x="423" y="18" text-anchor="middle" fill="#F5F5F7">Voz</text>
+        <!-- Row 2 -->
+        <rect x="0" y="36" width="114" height="28" rx="9" fill="#27272B" stroke="#34343B"/><text x="57" y="54" text-anchor="middle" fill="#F5F5F7">Rock</text>
+        <rect x="122" y="36" width="114" height="28" rx="9" fill="#27272B" stroke="#34343B"/><text x="179" y="54" text-anchor="middle" fill="#F5F5F7">Pop</text>
+        <rect x="244" y="36" width="114" height="28" rx="9" fill="#27272B" stroke="#34343B"/><text x="301" y="54" text-anchor="middle" fill="#F5F5F7">Eletrônica</text>
+        <rect x="366" y="36" width="114" height="28" rx="9" fill="#27272B" stroke="#34343B"/><text x="423" y="54" text-anchor="middle" fill="#F5F5F7">Noturno</text>
+      </g>
+
+      <!-- TV Extra FX Sliders -->
+      <g transform="translate(20, 254)" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">
+        <text x="0" y="12" fill="#F5F5F7">Reforço de graves (Bass Boost)</text>
+        <text x="228" y="12" text-anchor="end" fill="#FF4D6D" font-family="Consolas, monospace">80%</text>
+        <rect x="0" y="22" width="228" height="5" rx="2.5" fill="#38383E"/><rect x="0" y="22" width="182" height="5" rx="2.5" fill="#FF0033"/><circle cx="182" cy="24.5" r="6" fill="#F5F5F7"/>
+
+        <text x="252" y="12" fill="#F5F5F7">Efeito espacial (Surround)</text>
+        <text x="480" y="12" text-anchor="end" fill="#4FC3F7" font-family="Consolas, monospace">15%</text>
+        <rect x="252" y="22" width="228" height="5" rx="2.5" fill="#38383E"/><rect x="252" y="22" width="38" height="5" rx="2.5" fill="#4FC3F7"/><circle cx="290" cy="24.5" r="6" fill="#F5F5F7"/>
+      </g>
+    </g>
+
+    <!-- Bottom 3 Highlight Cards Under TV -->
+    <g transform="translate(0, 424)">
+      <rect x="0" y="0" width="212" height="128" rx="16" fill="#17171E" stroke="#FF0033" stroke-opacity="0.55" stroke-width="1.4"/>
+      <text x="18" y="30" fill="#FF4D6D" font-family="Segoe UI, sans-serif" font-size="13" font-weight="800">0 ms de Latência</text>
+      <text x="18" y="54" fill="#B8B8C6" font-family="Segoe UI, sans-serif" font-size="11.5">Ajuste instantâneo ao</text>
+      <text x="18" y="72" fill="#B8B8C6" font-family="Segoe UI, sans-serif" font-size="11.5">arrastar cada banda ou</text>
+      <text x="18" y="90" fill="#B8B8C6" font-family="Segoe UI, sans-serif" font-size="11.5">pressionar o controle</text>
+      <text x="18" y="108" fill="#B8B8C6" font-family="Segoe UI, sans-serif" font-size="11.5">remoto (D-pad).</text>
+
+      <rect x="226" y="0" width="212" height="128" rx="16" fill="#17171E" stroke="#00E676" stroke-opacity="0.55" stroke-width="1.4"/>
+      <text x="244" y="30" fill="#00E676" font-family="Segoe UI, sans-serif" font-size="13" font-weight="800">Headroom Inteligente</text>
+      <text x="244" y="54" fill="#B8B8C6" font-family="Segoe UI, sans-serif" font-size="11.5">Boost + Equalizador</text>
+      <text x="244" y="72" fill="#B8B8C6" font-family="Segoe UI, sans-serif" font-size="11.5">combinados preservam</text>
+      <text x="244" y="90" fill="#B8B8C6" font-family="Segoe UI, sans-serif" font-size="11.5">100% do desenho da</text>
+      <text x="244" y="108" fill="#B8B8C6" font-family="Segoe UI, sans-serif" font-size="11.5">curva sem achatamento.</text>
+
+      <rect x="452" y="0" width="212" height="128" rx="16" fill="#17171E" stroke="#4FC3F7" stroke-opacity="0.55" stroke-width="1.4"/>
+      <text x="470" y="30" fill="#4FC3F7" font-family="Segoe UI, sans-serif" font-size="13" font-weight="800">Leve &amp; Sem Bloat</text>
+      <text x="470" y="54" fill="#B8B8C6" font-family="Segoe UI, sans-serif" font-size="11.5">Java puro Android SDK,</text>
+      <text x="470" y="72" fill="#B8B8C6" font-family="Segoe UI, sans-serif" font-size="11.5">zero dependências,</text>
+      <text x="470" y="90" fill="#B8B8C6" font-family="Segoe UI, sans-serif" font-size="11.5">sem anúncios, APK</text>
+      <text x="470" y="108" fill="#B8B8C6" font-family="Segoe UI, sans-serif" font-size="11.5">minúsculo de ~41 KB.</text>
+    </g>
+  </g>
+</svg>
